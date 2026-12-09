@@ -53,5 +53,11 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.koin.android)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.ui)
+    implementation(libs.calf.ui)
     implementation(projects.composeApp)
+    implementation(projects.core.designsystem)
+    implementation("androidx.compose.material:material-icons-extended:1.7.8")
 }
